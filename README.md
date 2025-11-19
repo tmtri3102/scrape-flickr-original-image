@@ -1,11 +1,19 @@
-### 1. Clone this repository
+### 1. Clone this repository (skip if you're technical)
 
 If you haven't already, download [Node.js](https://nodejs.org/en/download) and [Git](https://git-scm.com/install/) first.
 
-Then open terminal, copy-paste and run these 2 commands:
+Then open terminal, copy-paste and run these commands:
 
 ```
+# Run this first
 git clone https://github.com/tmtri3102/scrape-flickr-original-image.git
+
+# Go to the path of the new folder downloaded
+# Example: ~/Downloads/scrape-flickr-original-image/
+
+# Then run: cd ~/Downloads/scrape-flickr-original-image/
+
+# Only then run:
 npm install
 ```
 
@@ -18,6 +26,8 @@ npm install
 | `OUTPUT_FILENAME` | The name for the saved file.         | Choose any filename you want, but keep the `.jpg` extension.                                    |
 
 ### 3. Run the script
+
+Still in the terminal that you `cd` to previously, run:
 
 ```
 node scrape.js
